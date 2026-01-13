@@ -1,0 +1,7 @@
+[DEBUG] 领用 fixture 被调用
+[DEBUG] 默认参数 fixture 被调用
+[DEBUG] 查询相应的JsON fixture 被调用
+2026-01-13 10:41:08 - core.client - INFO - 发送请求: POST https://sit-admin.estore.sinopec.com/gateway/hicmp-portal/call
+2026-01-13 10:41:08 - core.client - INFO - 发送请求: POST https://sit-admin.estore.sinopec.com/gateway/hicmp-portal/call
+2026-01-13 10:41:09 - core.client - INFO - 响应状态码: 200
+2026-01-13 10:41:09 - core.client - INFO - 响应状态码: 200

@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1","提交领用申请到审批中心","tests","2026-01-13","skipped","2026-01-13","TestCollarApplyQuery","test_collar_apply","",""
+"","122","新建领用申请","tests","2026-01-13","failed","2026-01-13","TestCollarApplyQuery","test_collar_apply","",""
+"","355","查询当天领用申请单","tests","2026-01-13","passed","2026-01-13","TestCollarApplyQuery","test_collar_apply","",""

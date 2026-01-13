@@ -1,0 +1,131 @@
+{
+  "url": "https://sit-admin.estore.sinopec.com/gateway/hicmp-portal/call",
+  "method": "POST",
+  "params": {},
+  "data": {},
+  "json": {
+    "method": "CollarApplySaveService",
+    "params": {
+      "saveData": [
+        {
+          "tableCode": "collarApplyPlu",
+          "funcCode": "STK-MAGE_COLLAR_APPLY",
+          "isMaster": false,
+          "detailRelation": [],
+          "rows": [
+            {
+              "billPluId": null,
+              "$state": "ADDED",
+              "billNo": null,
+              "serialNo": 1,
+              "pluId": "10000000079",
+              "pluCode": "00258",
+              "pluName": "味事达味极鲜酱油380ml",
+              "barCode": "6921480218287",
+              "depCode": null,
+              "packetId": "10000000079000007",
+              "packName": "瓶",
+              "packRate": "1",
+              "packetNum": "1",
+              "scatteredNum": "0",
+              "applyNum": "1.0000",
+              "collarNum": "0",
+              "taxesCode": "01",
+              "collarInTaxPrice": "7.5000",
+              "collarInTaxSum": "7.5000",
+              "price": "10.00",
+              "totalPrice": "10.00",
+              "unitName": "瓶",
+              "specDesc": "380ml",
+              "cargoNo": null,
+              "remark": null,
+              "collarExTaxPrice": "6.6400",
+              "collarExTaxSum": "6.6400",
+              "depName": null,
+              "pdtDate": null
+            }
+          ]
+        },
+        {
+          "tableCode": "collarApply",
+          "funcCode": "STK-MAGE_COLLAR_APPLY",
+          "isMaster": true,
+          "detailRelation": [
+            {
+              "masterKey": "billNo",
+              "detailKey": "billNo",
+              "tableCode": "collarApplyPlu"
+            }
+          ],
+          "rows": [
+            {
+              "rptDate": null,
+              "$state": "ADDED",
+              "collartypename": "职工福利",
+              "billId": null,
+              "billNo": null,
+              "bizBillType": "31603",
+              "collarOrgId": "46010003000005",
+              "outOrgCode": "46010003",
+              "depCode": "",
+              "outWhCode": "01",
+              "collarOrgCode": "46010003",
+              "collarCostBearing": null,
+              "collarDepCode": "",
+              "collarOrgName": "海口金盘站便利店",
+              "collarUserId": "1481392231439925264",
+              "collarUserCode": "111111",
+              "collarUserName": "郑少华",
+              "collarType": "1",
+              "outOrgId": "46010003000005",
+              "outOrgName": "海口金盘站便利店",
+              "outWhId": "460100030069",
+              "outWhName": "仓库",
+              "billStatus": "0",
+              "dealStatus": "0",
+              "collarItemNum": null,
+              "applyNum": "0",
+              "collarNum": "0",
+              "collarInTotal": "0",
+              "collarExTotal": "0",
+              "totalPrice": "0",
+              "subUserCode": null,
+              "subDate": null,
+              "approveUserCode": null,
+              "approveMsg": null,
+              "approveDate": null,
+              "accUserCode": null,
+              "accDate": null,
+              "accUserId": null,
+              "accUserName": null,
+              "crtUserId": null,
+              "crtUserCode": null,
+              "pluCode": null,
+              "crtDate": null,
+              "crtOrgCode": null,
+              "printNum": "0",
+              "printDate": null,
+              "crtUserName": null,
+              "crtOrgId": null,
+              "crtOrgName": null,
+              "subUserId": null,
+              "subUserName": null,
+              "approveProcessId": null,
+              "approceUserId": null,
+              "approveUserName": null,
+              "depName": "",
+              "collarDepName": "",
+              "sourceType": "0",
+              "remark": "自动化测试新建2026-01-13",
+              "version": "0",
+              "pluId": null,
+              "pluName": null
+            }
+          ]
+        }
+      ],
+      "saveMethod": "CollarApplySaveService"
+    }
+  },
+  "headers": {}
+}

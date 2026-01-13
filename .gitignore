@@ -1,0 +1,63 @@
+# ============================================
+# 精简版
+# ============================================
+
+# Python相关
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+
+# 包管理
+build/
+dist/
+*.egg-info/
+
+# 测试报告和日志
+.pytest_cache/
+.coverage
+htmlcov/
+reports/html/       # HTML报告
+reports/allure/     # Allure报告
+allure-results/
+allure-report/
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 配置文件（敏感）
+.env
+*.key
+*.pem
+config/local.yaml
+
+# 数据库
+*.db
+*.sqlite
+
+# 数据缓存
+data/cache/
+data/temp/
+
+# 大文件
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 保留空目录的结构
+!reports/.gitkeep
+!data/.gitkeep
+!data/schemas/.gitkeep
+!config/.gitkeep

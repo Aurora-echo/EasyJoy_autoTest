@@ -1,0 +1,2 @@
+[32mINFO    [0m core.client:client.py:72 发送请求: POST https://sit-admin.estore.sinopec.com/gateway/hicmp-portal/call
+[32mINFO    [0m core.client:client.py:81 响应状态码: 200

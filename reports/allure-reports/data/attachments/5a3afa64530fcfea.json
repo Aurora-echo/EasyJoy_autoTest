@@ -1,0 +1,192 @@
+{
+  "url": "https://sit-admin.estore.sinopec.com/gateway/hicmp-portal/call",
+  "method": "POST",
+  "params": {},
+  "data": {},
+  "json": {
+    "method": "CollarApplyQueryService",
+    "params": {
+      "dataobj": "collarApply",
+      "pageSize": 100,
+      "start": 1,
+      "condition": [
+        {
+          "field": "%billNo",
+          "value": ""
+        },
+        {
+          "field": "=collarOrgId",
+          "value": ""
+        },
+        {
+          "field": "=outOrgCode",
+          "value": ""
+        },
+        {
+          "field": "%depCode",
+          "value": ""
+        },
+        {
+          "field": "=outWhCode",
+          "value": ""
+        },
+        {
+          "field": "=collarOrgCode",
+          "value": ""
+        },
+        {
+          "field": "%collarDepCode",
+          "value": ""
+        },
+        {
+          "field": "=collarType",
+          "value": ""
+        },
+        {
+          "field": "=outOrgId",
+          "value": ""
+        },
+        {
+          "field": "=outWhId",
+          "value": ""
+        },
+        {
+          "field": "=billStatus",
+          "value": ""
+        },
+        {
+          "field": "=dealStatus",
+          "value": ""
+        },
+        {
+          "field": "=pluCode",
+          "value": ""
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "=pluId",
+          "value": ""
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "]crtDate",
+          "value": "2026-01-13 00:00:00"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        },
+        {
+          "field": "[crtDate",
+          "value": "2026-01-13 23:59:59"
+        }
+      ],
+      "isMaster": true,
+      "funccode": "STK-MAGE_COLLAR_APPLY",
+      "strategy": 0
+    }
+  },
+  "headers": {}
+}
