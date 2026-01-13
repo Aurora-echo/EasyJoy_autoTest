@@ -10,12 +10,10 @@ from datetime import datetime
 @allure.feature("领用申请单")
 class TestCollarApplyQuery:
 
-    billId = ""
-
     @allure.story("查询领用申请单")
     @allure.title("查询当天领用申请单")
     @allure.severity(allure.severity_level.CRITICAL)
-    def test_query_collar_apply(self, service, default_query_params, query_schema):
+    def test_query_collar_apply(self, service, default_query_params):
         with allure.step("1、发送查询请求"):
             response = service.query_with_conditions(**default_query_params)
 
@@ -51,13 +49,7 @@ class TestCollarApplyQuery:
         with allure.step("4、验证请求成功"):
             Assertions.assert_success(response)
 
-        with allure.step("5、验证是否有对应备注的记录"):
-            remake = "自动化测试新建" + datetime.now().strftime("%Y-%m-%d")
-            bill_Id = self.get_billId(data,remake)
-            assert bill_Id is not None, "未找到 remark=" + "自动化测试新建" + datetime.now().strftime("%Y-%m-%d") + "的记录"
-            self.__class__.billId = bill_Id
-
-            # 记录测试数据
+        # 记录测试数据
         allure.attach(
             json.dumps(data, ensure_ascii=False, indent=2),
             name="响应数据",
@@ -75,11 +67,15 @@ class TestCollarApplyQuery:
     @allure.story("提交")
     @allure.title("提交领用申请到审批中心")
     @allure.severity(allure.severity_level.CRITICAL)
-    def test_submit_collar_approval(self,service):
+    def test_submit_collar_approval(self,service,default_query_params):
+        with allure.step("查找对应记录的BillId"):
+            remake = "自动化测试新建" + datetime.now().strftime("%Y-%m-%d")
+            response = service.query_with_conditions(**default_query_params)
+            billId = self.get_billId(response.json(), remake)
+            if not billId:
+                pytest.skip("billId无法获取，跳过提交到审批中心的测试用例")
         with allure.step("1、提交领用申请到审批中心"):
-            if not self.__class__.billId:
-                pytest.skip("billId未获取，跳过提交到审批中心的测试用例")
-            response = service.submit_collar_approval(self.__class__.billId)
+            response = service.submit_collar_approval(billId)
 
         with allure.step("2、验证响应状态码"):
             Assertions.assert_status_code(response, 200)

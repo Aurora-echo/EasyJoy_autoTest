@@ -19,10 +19,10 @@ dist/
 .pytest_cache/
 .coverage
 htmlcov/
-reports/html/       # HTML报告
+reports/html/
 reports/allure/     # Allure报告
 allure-results/
-allure-report/
+allure-reports/
 *.log
 logs/
 

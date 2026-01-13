@@ -59,7 +59,7 @@ def client():
 
 @pytest.fixture(scope="session")
 def service():
-    """加载领用的对象"""
+    """加载领用接口封装的对象"""
     print("[DEBUG] 领用 fixture 被调用")
     return collar_service
 

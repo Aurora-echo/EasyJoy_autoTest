@@ -31,7 +31,7 @@ class Assertions:
 
     @staticmethod
     def assert_response_structure(response, check_data_structure: bool = True) :
-        """断言响应结构 - 适配你的接口格式
+        """断言响应结构
         Args:
             response: requests.Response对象
             check_data_structure: 是否检查data字段结构
@@ -39,26 +39,27 @@ class Assertions:
             date:响应的数据
         """
         data = response.json()
+
         # 检查接口必须字段，判断接口返回的是否含有对应字段，以及对应字段的值是否正确
         required_fields = ["code", "msg", "data"]
         for field in required_fields:
             assert field in data, f"响应缺少必需字段: {field}"
 
         # 检查code是否为0（表示成功）
-        assert data["code"] == 0, f"业务错误码: {data['code']}, 消息: {data.get('msg', '未知错误')}"
+        assert data["code"] == 0, f"code值为: {data['code']}, 消息: {data.get('msg', '未知错误')} \n响应数据：{data}"
 
         # 检查msg是否为"Ok"或包含成功信息
-        assert data["msg"].lower() == "ok" or "成功" or "数据更新成功" in data["msg"], f"业务消息异常: {data['msg']}"
+        assert data["msg"].lower() == "ok" or "成功" or "数据更新成功" in data["msg"], f"msg返回异常: {data['msg']} \n响应数据：{data}"
 
         # 如果有count字段，检查是否为非负整数
         if "count" in data:
-            assert isinstance(data["count"], (int, float)), f"count字段类型错误: {type(data['count'])}"
-            assert data["count"] >= 0, f"count值为负数: {data['count']}"
+            assert isinstance(data["count"], (int, float)), f"count字段类型错误: {type(data['count'])} \n响应数据：{data}"
+            assert data["count"] >= 0, f"count值为负数: {data['count']} \n响应数据：{data}"
 
         # 检查data字段类型
         if check_data_structure:
             if data["data"] is not None:
-                assert isinstance(data["data"], (list, dict)), f"data字段类型应为list或dict，实际为: {type(data['data'])}"
+                assert isinstance(data["data"], (list, dict)), f"data字段类型应为list或dict，实际为: {type(data['data'])} \n响应数据：{data}"
         return data
 
     @staticmethod
@@ -70,14 +71,14 @@ class Assertions:
         data = response.json()
 
         # 检查状态码
-        assert response.status_code == 200, f"HTTP状态码异常: {response.status_code}"
+        assert response.status_code == 200, f"HTTP状态码异常: {response.status_code} \n响应数据：{data}"
 
         # 检查业务码
-        assert data["code"] == 0, f"业务错误码: {data['code']}"
+        assert data["code"] == 0, f"业务错误码: {data['code']} \n响应数据：{data}"
 
         # 检查消息
         assert data["msg"].lower() == "ok" or "成功" in data["msg"], \
-            f"业务消息异常: {data['msg']}"
+            f"业务消息异常: {data['msg']} \n响应数据：{data}"
 
     @staticmethod
     def assert_json_schema(response, schema: Dict[str, Any]):
@@ -90,7 +91,6 @@ class Assertions:
         elapsed_ms = response.elapsed.total_seconds() * 1000
         assert elapsed_ms < max_time, \
             f"响应时间过长: {elapsed_ms:.2f}ms (最大允许: {max_time}ms)"
-
         return elapsed_ms
 
     @staticmethod

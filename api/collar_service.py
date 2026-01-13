@@ -222,7 +222,7 @@ class CollarApplyService:
     def submit_collar_approval(self,billId: str) -> Dict[str,Any]:
         default_parme = {
             "method": "CollarApplySubmitService",
-            "parme":{
+            "params":{
                 "billId":billId,
                 "version":0
             }
